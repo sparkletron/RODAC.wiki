@@ -1,4 +1,8 @@
+<span>Colecovision Multicart Manual</span>
+
 ![image](src/img/SPARKLETRON.png)
+
+<span>Jay Convertino</span>
 
 # Usage
 
@@ -38,8 +42,7 @@ COMING SOON(TM)
 
 ## Directory Guide
 
-The above listing shows the important directories for this project. The
-list below describes each section.
+Below highlights important folders from the root of RODAC.
 
 1.  **docs** Contains all documentation related to this project.
     
