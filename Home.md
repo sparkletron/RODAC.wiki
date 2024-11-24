@@ -97,6 +97,15 @@ in the apps/multicart folder.
 $ make coleco
 ```
 
+### controller\_check
+
+Controller Check is simple, it uses text mode to put the current button
+being pressed on screen. Tested only for the colecovision at this time.
+
+``` bash
+$ make coleco
+```
+
 ## Directory Guide
 
 Below highlights important folders from the root of RODAC.
@@ -117,6 +126,9 @@ Below highlights important folders from the root of RODAC.
     
       - **mutlicart** Example multicart application, written for the
         coleco only.
+    
+      - **controller\_check** Example controller input application,
+        written for the coleco only.
 
 3.  **drivers** Contains all source code related to the project.
     
